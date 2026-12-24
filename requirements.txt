@@ -1,0 +1,5 @@
+# PyTorch must be installed as a CUDA build matching your NVIDIA driver.
+# Example for CUDA 13:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+# torch
+nvidia-ml-py>=13
